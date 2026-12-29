@@ -4,6 +4,8 @@ The SA-2 Samson from *Avatar* as a flyable helicopter.
 
 > [!WARNING]
 > This mod was made using AI.
+>
+> I did not make the 3D model. It was made by other people, see [Credits](#credits).
 
 ![SA-2 Samson](images/samson.jpg)
 
@@ -70,5 +72,7 @@ The fuel probe is only for looks.
 In multiplayer every player needs the mod. To uninstall, delete the `SamsonPack` folder.
 
 ## Credits
+
+I did not make the 3D model of the Samson. It was taken from existing work, and all credit for it goes to the original authors.
 
 3D models and textures: Nemeth Designs, James Cameron's Avatar: The Game, SkylineGTRFreak, Eagleskinner (Trudy livery).
