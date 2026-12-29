@@ -2,6 +2,9 @@
 
 The SA-2 Samson from *Avatar* as a flyable helicopter.
 
+> [!WARNING]
+> This mod was made using AI.
+
 ![SA-2 Samson](images/samson.jpg)
 
 - More than 70 liveries: RDA, Na'vi clans, BDF, PALA and more
