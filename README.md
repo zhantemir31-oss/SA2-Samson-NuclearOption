@@ -1,6 +1,6 @@
 # SA-2 Samson for Nuclear Option
 
-The SA-2 Samson from *Avatar* as a flyable helicopter.
+The SA-2 Samson from *Avatar* as a flyable twin-rotor convertiplane.
 
 > [!WARNING]
 > This mod was made using AI.
