@@ -14,21 +14,19 @@ The SA-2 Samson from *Avatar* as a flyable helicopter.
 
 ## Features
 
-Click a moving preview to open the full video.
-
 **Cockpit start-up**
 
-[![Cockpit start-up](images/1_cockpit_startup.webp)](videos/1_cockpit_startup.mp4)
+https://github.com/user-attachments/assets/df068b2b-6e7b-464f-b9df-927ae9c23a77
 
 **Rotor start-up**
 
-[![Rotor start-up](images/2_rotor_startup.webp)](videos/2_rotor_startup.mp4)
+https://github.com/user-attachments/assets/9a7b38b3-1165-41ec-af6f-80b337d54da9
 
 **Door guns**, with gunners or automatic
 
 ![Door guns](images/door_guns.jpg)
 
-[![Door gunner](images/7_door_gunner.webp)](videos/7_door_gunner.mp4)
+https://github.com/user-attachments/assets/d25b4c6c-6d22-4168-9346-1880d97ec9ba
 
 **Infantry squads** of 6, 12 or 22; bigger squads capture faster
 
@@ -38,17 +36,17 @@ Click a moving preview to open the full video.
 
 ![Rotors](images/rotors.jpg)
 
-[![Ring movement](images/3_ring_movement.webp)](videos/3_ring_movement.mp4)
+https://github.com/user-attachments/assets/c8817726-2041-4a19-901b-881e3252b886
 
 **Landing gear**: skids, or folding wheels with three rear wheel positions, one in a bay under the hull with working suspension
 
 ![Rear wheel suspension](images/rear_gear.jpg)
 
-[![Rear wheel in the hull bay](images/4_landing_gear_hull_bay.webp)](videos/4_landing_gear_hull_bay.mp4)
+https://github.com/user-attachments/assets/42393cd3-6d73-4dc0-b8c6-4a2b28be9802
 
-[![Rear wheel on the tail boom](images/5_landing_gear_tail_boom.webp)](videos/5_landing_gear_tail_boom.mp4)
+https://github.com/user-attachments/assets/3a53bd29-e736-4910-8f89-ca3c6db514c9
 
-[![Standard wheels](images/6_landing_gear_wheels.webp)](videos/6_landing_gear_wheels.mp4)
+https://github.com/user-attachments/assets/9ce2893b-5d89-4ba9-b936-65f2eedbf41b
 
 ![Tail boom wheel and fuel probe](images/wheels_probe.jpg)
 
