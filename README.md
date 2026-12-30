@@ -61,6 +61,22 @@ https://github.com/user-attachments/assets/70aa8b85-9fe8-45d7-a50d-8e81d16cf98c
 </details>
 
 <details>
+<summary><b>Damage and internal structure</b></summary>
+
+Shot-up panels tear open and show what is inside: frames, engines, gearbox, fuel cells, pipes and wiring.
+
+| | |
+|---|---|
+| **Damage** ![Damage](images/options/damage_light.jpg) | **Damaged rotor ring** ![Damaged rotor ring](images/options/damage_ring.jpg) |
+| **Structure, front** ![Structure, front](images/options/inside_front.jpg) | **Structure, rear** ![Structure, rear](images/options/inside_rear.jpg) |
+
+**Heavy damage**
+
+![Heavy damage](images/options/damage_torn_tail.jpg)
+
+</details>
+
+<details>
 <summary><b>Liveries</b></summary>
 
 **RDA**
