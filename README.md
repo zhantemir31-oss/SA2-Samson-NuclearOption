@@ -9,8 +9,9 @@ The SA-2 Samson from *Avatar* as a flyable tiltrotor-wing general utility aircra
 
 ![SA-2 Samson](images/samson.jpg)
 
-- Door guns, belly turret, and wings with pylons for weapons and fuel tanks
-- Infantry squads of up to 22, or a crane version that carries cargo
+- Its own Hornet missiles, door guns, belly turret, and wings with pylons for weapons and fuel tanks
+- Infantry squads of up to 22, or a crane version that pulls cargo up from the ground and carries it
+- Flight assist that can be switched off
 - Skids or folding wheels, working radars, tinted cockpit glass
 - More than 70 liveries
 
@@ -56,7 +57,8 @@ https://github.com/user-attachments/assets/70aa8b85-9fe8-45d7-a50d-8e81d16cf98c
 | **Wings** ![Wings](images/options/wings_weapons.jpg) | **Belly turret** ![Belly turret](images/options/turret_30.jpg) |
 | **Door guns** ![Door guns](images/options/doors_gunner_and_squad.jpg) | **Large squad** ![Large squad](images/options/doors_large_squad.jpg) |
 | **Crane version** ![Crane version](images/options/crane_ammo.jpg) | **Folding wheels** ![Folding wheels](images/options/gear_main.jpg) |
-| **Radar** ![Radar](images/options/radar_dome.jpg) | **Cockpit glass** ![Cockpit glass](images/options/glass_shimmer.jpg) |
+| **Hornet missiles** ![Hornet missiles](images/options/hornet.jpg) | **Radar** ![Radar](images/options/radar_dome.jpg) |
+| **Cockpit glass** ![Cockpit glass](images/options/glass_shimmer.jpg) | |
 
 </details>
 
