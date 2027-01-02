@@ -16,7 +16,7 @@ The SA-2 Samson from *Avatar* as a flyable tiltrotor-wing general utility aircra
 - Skids or folding wheels, working radars, tinted cockpit glass
 - More than 70 liveries
 
-[![Rotor rings moving](images/clips/rings.webp)](videos/rings.mp4)
+![Rotor rings moving](images/clips/rings.webp)
 
 ## Install
 
@@ -34,19 +34,19 @@ In multiplayer every player needs the mod. To uninstall, delete the `SamsonPack`
 
 **Cockpit start-up**
 
-[![Cockpit start-up](images/clips/cockpit.webp)](videos/cockpit.mp4)
+![Cockpit start-up](images/clips/cockpit.webp)
 
 **Rotor start-up**
 
-[![Rotor start-up](images/clips/rotor_start.webp)](videos/rotor_start.mp4)
+![Rotor start-up](images/clips/rotor_start.webp)
 
 **Door guns**
 
-[![Door guns](images/clips/door_guns.webp)](videos/door_guns.mp4)
+![Door guns](images/clips/door_guns.webp)
 
 **Landing gear**
 
-[![Landing gear](images/clips/landing_gear.webp)](videos/landing_gear.mp4)
+![Landing gear](images/clips/landing_gear.webp)
 
 </details>
 
