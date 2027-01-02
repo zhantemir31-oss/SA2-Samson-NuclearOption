@@ -11,7 +11,8 @@ The SA-2 Samson from *Avatar* as a flyable tiltrotor-wing general utility aircra
 
 - Its own Hornet missiles, door guns, belly turret, and wings with pylons for weapons and fuel tanks
 - Infantry squads of up to 22, or a crane version that pulls cargo up from the ground and carries it
-- Flight assist that can be switched off, and rotors that lean back as an air brake
+- Flight assist: gently levels her in the hover and at very low speed. Switch it off with the game's flight assist key to set the rotor tilt yourself
+- Air brake: throttle down at speed and the rotors lean back to slow her. It fades out as she comes to a stop
 - Skids or folding wheels, working radars, tinted cockpit glass
 - More than 70 liveries
 
